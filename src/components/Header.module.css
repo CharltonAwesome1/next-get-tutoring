@@ -1,0 +1,24 @@
+.header {
+  background: linear-gradient(135deg, var(--primary-purple), rgba(140,82,255,0.78));
+  color: white;
+  padding: 18px 20px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  margin-right: 10px;
+}
+
+.brandMain {
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.brandSub {
+  font-size: 0.8rem;
+  opacity: 0.9;
+}

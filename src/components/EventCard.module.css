@@ -1,0 +1,131 @@
+.card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  flex: 1 1 auto;
+  min-height: 20vh; 
+  /* min-height: 420px;  */
+  /* imaging hardcoding values. could never be me */
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+.imageWrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 160px;
+  overflow: hidden;
+  background: linear-gradient(180deg, rgba(255,255,255,0.6), rgba(250,250,250,0.6));
+}
+
+.imageWrap img {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  width: auto;
+  display: block;
+}
+
+.overlay {
+  position: absolute;
+}
+
+.body {
+  padding: 12px;
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.meta {
+  margin-bottom: 8px;
+}
+
+.small {
+  color: var(--text-dark);
+  font-size: 0.9rem;
+}
+
+.maxLearners {
+  font-size: 0.85rem;
+  color: rgba(0,0,0,0.6);
+}
+
+.bottomRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.tutorBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.priceBadge {
+  background: var(--accent-orange);
+  color: #222;
+  font-weight: 700;
+  padding: 0.45rem 0.6rem;
+  border-radius: 6px;
+  display: inline-block;
+  text-align: center;
+  min-width: 110px;
+}
+
+.tutorName {
+  font-size: 0.95rem;
+}
+
+.tutorAvatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+  display: block;
+}
+
+.registerBtn {
+  border-radius: 999px;
+  padding: 0.35rem 0.9rem;
+  font-size: 0.9rem;
+  border: 1px solid rgba(0,0,0,0.08);
+  background: transparent;
+  cursor: pointer;
+  min-width: 110px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 576px) {
+  .imageWrap { height: 120px }
+  .imageWrap img { max-height: 100px }
+  .tutorAvatar { width: 48px; height: 48px }
+
+  .bottomRow { flex-direction: column; align-items: flex-start; gap: 8px }
+  .actions { align-items: flex-start }
+}

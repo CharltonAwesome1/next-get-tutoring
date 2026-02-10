@@ -1,0 +1,13 @@
+:root {
+  --tri-1: #4510A9; /* 69,16,169 */
+  --tri-2: #8972EC; /*  137,114,236 */
+  --tri-3: #F5A00E; /* 245, 160,14 */
+  --tri-4: #FEDE58; /* 254,222,88 */
+  --tri-5: #FFBD5A; /* 255,189,90 */
+
+  --primary-purple: #8C52FF; 
+  --accent-orange: #FF914D;
+  --accent-yellow: #FFDE59;
+  --text-dark: #2b2b2b;
+  --bg-light: #fcfcfd;
+}
